@@ -1,0 +1,80 @@
+body {
+    background: linear-gradient(135deg, #00c6ff 0%, #00ff99 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+    border-radius: 1.5rem;
+    overflow: hidden;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.bg-gradient {
+    background: linear-gradient(to right, #0181a5, #1bca84) !important;
+}
+
+.list-group-item {
+    border: none;
+    border-radius: 1rem !important;
+    margin-bottom: 0.75rem;
+    transition: all 0.3s ease;
+    padding: 1rem 1.25rem;
+    background: #f8f9fa;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.list-group-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.completed {
+    background: #d4edda !important;
+    text-decoration: line-through;
+    opacity: 0.8;
+}
+
+.completed span {
+    color: #155724;
+}
+
+.todo-text {
+    font-size: 1.1rem;
+    flex: 1;
+    word-break: break-word;
+}
+
+.btn-success {
+    background: #28a745;
+    border: none;
+}
+
+.btn-danger {
+    background: #dc3545;
+    border: none;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+#todo-input:focus {
+    box-shadow: 0 0 0 0.25rem rgba(90, 103, 216, 0.25);
+    border-color: #5a67d8;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.list-group-item {
+    animation: fadeIn 0.4s ease-out;
+}
+
+.card-header h1,
+.card-header p {
+    color: #ffffff !important;
+}
